@@ -1,0 +1,15 @@
+{
+    "[rust]": {
+        "editor.tabSize": 2,
+    },
+    "[typescript]": {
+        "editor.tabSize": 2,
+        "editor.rulers": [100],
+    },
+    "[html]": {
+        "editor.suggest.insertMode": "replace",
+        "editor.tabSize": 2,
+    },
+    "rust-analyzer.cargo.allTargets": false,
+    "rust-analyzer.check.workspace": true,
+}

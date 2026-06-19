@@ -1,0 +1,9 @@
+[target.aarch64-unknown-linux-gnu]
+linker = "aarch64-linux-gnu-gcc"
+
+[target.armv7-unknown-linux-gnueabi]
+linker = "arm-linux-gnueabi-gcc"
+rustflags = ["-Cpanic=abort", "-Clink-arg=-no-pie", "-Clink-arg=-fno-PIC", "-Clink-arg=-static", "-Clink-arg=-Wl,-Ttext-segment=0x40000000", "-Clink-arg=-Wl,citrux_kernel/script.ld", "-Clink-arg=-nostartfiles", "-Cforce-unwind-tables=no"]
+
+[build]
+target = ["armv7-unknown-linux-gnueabi"]
